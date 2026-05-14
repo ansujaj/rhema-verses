@@ -1,0 +1,16 @@
+{
+  "name": "rhema-verses",
+  "version": "1.0.0",
+  "description": "A Rhema Verses web app - Bible verses organized by spiritual categories",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "build": "cd client && npm run build",
+    "start": "cd server && node index.js"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
